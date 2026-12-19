@@ -38,15 +38,14 @@ for n in range(rows):
     print(val, end=" ")
   print()
 ## Sample Output
-    1
+      1
     
-   1 1
+     1 1
    
-  1 2 1
-
-  
- 1 3 3 1
+    1 2 1
  
-1 4 6 4 1
+     1 3 3 1
+  
+     1 4 6 4 1
 ## Result
 The Python program successfully reads the number of rows from the user, calculates each entry using the binomial coefficient formula, aligns the rows with leading spaces, and prints Pascal's Triangle.
